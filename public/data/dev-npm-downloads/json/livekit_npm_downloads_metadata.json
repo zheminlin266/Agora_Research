@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-19T08:27:39.531584+00:00",
+  "generated_at_utc": "2026-12-09T03:14:04.909637+00:00",
   "vendor": "livekit",
   "source": {
     "registry": "https://registry.npmjs.org",
     "downloads": "https://api.npmjs.org/downloads",
     "weekly_grain": "Monday-start weeks",
-    "latest_download_day": "2026-11-17",
-    "latest_complete_week_start": "2026-11-09",
+    "latest_download_day": "2026-12-07",
+    "latest_complete_week_start": "2026-11-30",
     "incomplete_week_starts": [
       "2026-10-05",
       "2026-10-12",
@@ -16,7 +16,7 @@
   },
   "dataset": {
     "csv": "livekit_npm_weekly_downloads.csv",
-    "rows": 305,
+    "rows": 308,
     "columns": [
       "week_start",
       "livekit-client",
@@ -25,22 +25,22 @@
       "@livekit/agents",
       "@livekit/agents-plugin-silero"
     ],
-    "latest_complete_week_start": "2026-11-09"
+    "latest_complete_week_start": "2026-11-30"
   },
   "packages": {
     "livekit-client": {
       "exists": true,
       "created": "2021-01-24T23:09:43.737Z",
-      "modified": "2026-11-14T09:48:24.394Z",
-      "latest_version": "2.24.1",
+      "modified": "2026-12-08T16:28:40.708Z",
+      "latest_version": "2.26.3",
       "description": "JavaScript/TypeScript client SDK for LiveKit",
       "error": null
     },
     "@livekit/components-react": {
       "exists": true,
       "created": "2022-10-07T08:26:58.958Z",
-      "modified": "2026-11-05T13:18:17.967Z",
-      "latest_version": "2.9.25",
+      "modified": "2026-12-04T00:53:53.085Z",
+      "latest_version": "2.9.26",
       "description": null,
       "error": null
     },
@@ -55,16 +55,16 @@
     "@livekit/agents": {
       "exists": true,
       "created": "2024-05-21T08:53:35.047Z",
-      "modified": "2026-11-18T22:02:17.722Z",
-      "latest_version": "1.10.1",
+      "modified": "2026-12-02T19:24:12.451Z",
+      "latest_version": "1.11.1",
       "description": "LiveKit Agents - Node.js",
       "error": null
     },
     "@livekit/agents-plugin-silero": {
       "exists": true,
       "created": "2024-11-10T15:13:39.024Z",
-      "modified": "2026-11-18T21:58:42.452Z",
-      "latest_version": "1.10.1",
+      "modified": "2026-12-02T22:09:29.812Z",
+      "latest_version": "1.11.1",
       "description": "Silero voice activity detection LiveKit Node Agents",
       "error": null
     }

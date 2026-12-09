@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-11-19T08:28:16+00:00",
+  "generated_at_utc": "2026-12-09T03:14:25+00:00",
   "vendor": "livekit",
   "source": {
     "download_table": "pypi.pypi_downloads_per_day",
     "download_provider": "ClickPy public ClickHouse endpoint",
     "metadata_provider": "PyPI JSON API",
-    "source_last_date": "2026-11-18",
+    "source_last_date": "2026-12-08",
     "weekly_grain": "Monday-start weeks",
-    "latest_complete_week_start": "2026-11-09"
+    "latest_complete_week_start": "2026-11-30"
   },
   "dataset": {
     "csv": "livekit_pypi_weekly_downloads.csv",
-    "rows": 181,
+    "rows": 184,
     "first_week_start": "2023-06-05",
-    "last_week_start": "2026-11-16",
-    "latest_complete_week_start": "2026-11-09",
+    "last_week_start": "2026-12-07",
+    "latest_complete_week_start": "2026-11-30",
     "columns": [
       "week_start",
       "livekit",
@@ -46,7 +46,7 @@
     "livekit-agents": {
       "exists": true,
       "summary": "A powerful framework for building realtime voice AI agents",
-      "latest_version": "1.8.13",
+      "latest_version": "1.9.1",
       "requires_python": "<3.16,>=3.10",
       "first_upload": "2023-11-14",
       "package_url": "https://pypi.org/project/livekit-agents/",
