@@ -5,11 +5,25 @@ import { getArticleStructuredData, serializeStructuredData, siteStructuredData, 
 
 const articles = contentManifest.filter((entry) => entry.kind === "article");
 const pages = [{ href: "/" }, ...contentManifest.filter((entry) => entry.kind !== "external")];
-const authorId = `${siteUrl}/#author`;
+const authorId = "https://www.zhemin.ltd/#person";
 const siteId = `${siteUrl}/#website`;
 
-assert.equal(siteStructuredData["@graph"].find((entry) => entry["@type"] === "Person")["@id"], authorId);
-assert.equal(siteStructuredData["@graph"].find((entry) => entry["@type"] === "WebSite")["@id"], siteId);
+assert.deepEqual(siteStructuredData["@graph"].find((entry) => entry["@type"] === "Person"), {
+  "@type": "Person",
+  "@id": authorId,
+  name: "Zhemin Lin",
+  alternateName: "Zhemin",
+  url: "https://www.zhemin.ltd/",
+  sameAs: [
+    "https://x.com/zheminlin",
+    "https://github.com/zheminlin266",
+    "https://www.linkedin.com/in/zhemin-lin-47b721169",
+    "https://www.xiaohongshu.com/user/profile/5c15276d0000000006036713",
+  ],
+});
+const website = siteStructuredData["@graph"].find((entry) => entry["@type"] === "WebSite");
+assert.equal(website["@id"], siteId);
+assert.deepEqual(website.publisher, { "@id": authorId });
 
 for (const article of articles) {
   const metadata = getArticleMetadata(article.id);
@@ -65,7 +79,7 @@ if (baseIndex !== -1) {
     assert.equal(canonicals[0][1], new URL(page.href, siteUrl).href);
     const schemas = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
       .map((match) => JSON.parse(match[1]));
-    assert(schemas.some((schema) => schema["@graph"]?.some((entity) => entity["@type"] === "WebSite")), page.href);
+    assert.deepEqual(schemas.filter((schema) => schema["@graph"]), [siteStructuredData], page.href);
     const article = articles.find((entry) => entry.href === page.href);
     const articleSchemas = schemas.filter((schema) => schema["@type"] === "Article");
     assert.equal(articleSchemas.length, article ? 1 : 0, page.href);

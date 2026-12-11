@@ -4,9 +4,16 @@ export const siteUrl = "https://agora.zhemin.ltd";
 
 const author = {
   "@type": "Person",
-  "@id": `${siteUrl}/#author`,
-  name: "Zhemin",
-  url: "https://www.zhemin.ltd",
+  "@id": "https://www.zhemin.ltd/#person",
+  name: "Zhemin Lin",
+  alternateName: "Zhemin",
+  url: "https://www.zhemin.ltd/",
+  sameAs: [
+    "https://x.com/zheminlin",
+    "https://github.com/zheminlin266",
+    "https://www.linkedin.com/in/zhemin-lin-47b721169",
+    "https://www.xiaohongshu.com/user/profile/5c15276d0000000006036713",
+  ],
 };
 
 export const siteStructuredData = {
