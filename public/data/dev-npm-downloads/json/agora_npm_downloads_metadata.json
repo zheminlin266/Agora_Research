@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-09T03:13:46.923070+00:00",
+  "generated_at_utc": "2026-12-25T02:16:53.393389+00:00",
   "vendor": "agora",
   "source": {
     "registry": "https://registry.npmjs.org",
     "downloads": "https://api.npmjs.org/downloads",
     "weekly_grain": "Monday-start weeks",
-    "latest_download_day": "2026-12-07",
-    "latest_complete_week_start": "2026-11-30",
+    "latest_download_day": "2026-12-23",
+    "latest_complete_week_start": "2026-12-14",
     "incomplete_week_starts": [
       "2026-10-05",
       "2026-10-12",
@@ -16,7 +16,7 @@
   },
   "dataset": {
     "csv": "agora_npm_weekly_downloads.csv",
-    "rows": 496,
+    "rows": 498,
     "columns": [
       "week_start",
       "agora-rtc-sdk-ng",
@@ -24,14 +24,14 @@
       "agora-rtc-react",
       "react-native-agora"
     ],
-    "latest_complete_week_start": "2026-11-30"
+    "latest_complete_week_start": "2026-12-14"
   },
   "packages": {
     "agora-rtc-sdk-ng": {
       "exists": true,
       "created": "2020-03-02T11:06:28.278Z",
-      "modified": "2026-12-07T04:44:59.958Z",
-      "latest_version": "4.24.10",
+      "modified": "2026-12-24T13:00:45.869Z",
+      "latest_version": "4.25.0",
       "description": "Agora WebRTC SDK for JavaScript",
       "error": null
     },
@@ -54,7 +54,7 @@
     "react-native-agora": {
       "exists": true,
       "created": "2017-06-13T10:15:31.546Z",
-      "modified": "2026-10-16T10:46:12.165Z",
+      "modified": "2026-12-24T08:20:18.606Z",
       "latest_version": "4.6.4",
       "description": "Agora RTC SDK For React Native",
       "error": null
