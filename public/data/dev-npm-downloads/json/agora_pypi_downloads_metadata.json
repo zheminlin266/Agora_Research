@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-09T03:14:21+00:00",
+  "generated_at_utc": "2026-12-25T02:17:34+00:00",
   "vendor": "agora",
   "source": {
     "download_table": "pypi.pypi_downloads_per_day",
     "download_provider": "ClickPy public ClickHouse endpoint",
     "metadata_provider": "PyPI JSON API",
-    "source_last_date": "2026-12-08",
+    "source_last_date": "2026-12-24",
     "weekly_grain": "Monday-start weeks",
-    "latest_complete_week_start": "2026-11-30"
+    "latest_complete_week_start": "2026-12-14"
   },
   "dataset": {
     "csv": "agora_pypi_weekly_downloads.csv",
-    "rows": 263,
+    "rows": 265,
     "first_week_start": "2021-11-29",
-    "last_week_start": "2026-12-07",
-    "latest_complete_week_start": "2026-11-30",
+    "last_week_start": "2026-12-21",
+    "latest_complete_week_start": "2026-12-14",
     "columns": [
       "week_start",
       "agora-token-builder",
@@ -35,7 +35,7 @@
     "agora-python-server-sdk": {
       "exists": true,
       "summary": "A Python SDK for Agora Server",
-      "latest_version": "2.4.11",
+      "latest_version": "2.4.12",
       "requires_python": ">=3.10",
       "first_upload": "2024-09-14",
       "package_url": "https://pypi.org/project/agora-python-server-sdk/",
